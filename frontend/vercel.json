@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "https://YOUR-BACKEND-RENDER-URL.onrender.com/api/$1" },
-    { "source": "/uploads/(.*)", "destination": "https://YOUR-BACKEND-RENDER-URL.onrender.com/uploads/$1" },
+    { "source": "/api/(.*)", "destination": "https://civicpulse-backend-nefo.onrender.com/api/$1" },
+    { "source": "/uploads/(.*)", "destination": "https://civicpulse-backend-nefo.onrender.com/uploads/$1" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
