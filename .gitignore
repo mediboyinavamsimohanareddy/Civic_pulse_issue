@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Maven & Build outputs
+target/
+dist/
+build/
+*.jar
+*.war
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.iml
+
+# Environment variables & Local Data
+.env
+.env.local
+*.log
+data/
+uploads/
